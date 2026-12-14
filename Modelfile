@@ -1,0 +1,5 @@
+# Run `python3 qb_zerospine.py ollama` (auto-heals Split-2 symlink & registers model).
+FROM ./Qwen4-35B-A3B-ZeroSpine-512K-IQ3_S-00001-of-00002.gguf
+PARAMETER temperature 0.2
+PARAMETER num_ctx 131072
+PARAMETER stop "<|im_end|>"

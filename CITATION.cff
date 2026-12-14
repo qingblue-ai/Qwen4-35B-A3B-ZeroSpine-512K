@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this model or systems toolkit, please cite it using the metadata below."
+title: "Qwen4-35B-A3B-ZeroSpine-512K"
+type: software
+authors:
+  - name: "QingBlue (天青色) Open-Source Research Lab"
+    website: "https://qing.blue"
+license: Apache-2.0
+date-released: "2026-12-13"
+url: "https://huggingface.co/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-512K"
+repository-code: "https://github.com/qingblue-ai/Qwen4-35B-A3B-ZeroSpine-512K"
